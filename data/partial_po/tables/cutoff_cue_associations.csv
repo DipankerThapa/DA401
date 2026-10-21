@@ -1,0 +1,33 @@
+"cue","category","cutoff","comparison","log_OR","SE","OR","CI_low","CI_high","status","raw_log_OR"
+"organic","breakfast_cereals","A","A versus B-E",-0.875776271953863,0.072855835223507,0.416538546951648,0.361109620448473,0.480475598742314,"diagnostic identifiable-block Wald approximation",-0.875776271953863
+"organic","breakfast_cereals","B","A-B versus C-E",-0.888648559902133,0.0657107958811552,0.411211104580876,0.361518624075544,0.467734056476408,"diagnostic identifiable-block Wald approximation",-0.888648559902133
+"organic","breakfast_cereals","C","A-C versus D-E",-0.956238760960559,0.064509995019969,0.384335749421923,0.338687186529997,0.436136866579179,"diagnostic identifiable-block Wald approximation",-0.956238760960559
+"organic","breakfast_cereals","D","A-D versus E",-1.39270395952768,0.171609678331594,0.248402724812697,0.177451325704096,0.347723035877822,"diagnostic identifiable-block Wald approximation",-1.39270395952768
+"organic","yogurts","A","A versus B-E",0.684497511994578,0.0947373455500904,1.9827752643878,1.64676427109002,2.38734700411362,"diagnostic identifiable-block Wald approximation",0.684497511994578
+"organic","yogurts","B","A-B versus C-E",0.129008804693079,0.0626699612982691,1.13770014122219,1.00619478938002,1.28639267962671,"diagnostic identifiable-block Wald approximation",0.129008804693079
+"organic","yogurts","C","A-C versus D-E",-0.857355074040264,0.367739831530487,0.424282796143651,0.206361634122953,0.872332165174746,"diagnostic identifiable-block Wald approximation",-0.857355074040264
+"organic","yogurts","D","A-D versus E",,,,,,"not finitely estimable: separation / no E yogurts",0
+"organic","bars","A","A versus B-E",0.41217658868337,0.434489861301912,1.51010107954636,0.644407789690212,3.53876118031308,"diagnostic identifiable-block Wald approximation",0.41217658868337
+"organic","bars","B","A-B versus C-E",0.468281800840338,0.329674989773999,1.59724744494514,0.837041875635177,3.04787547032561,"diagnostic identifiable-block Wald approximation",0.468281800840338
+"organic","bars","C","A-C versus D-E",-0.12355771063278,0.153783542892004,0.883770636809661,0.653787139874543,1.19465570802881,"diagnostic identifiable-block Wald approximation",-0.12355771063278
+"organic","bars","D","A-D versus E",-0.917458101556937,0.202222477651448,0.399533324571258,0.268792880275626,0.593865720250021,"diagnostic identifiable-block Wald approximation",-0.917458101556937
+"organic","packaged_snacks","A","A versus B-E",-1.4686074231798,0.154896545462144,0.230245897135114,0.169957877459283,0.311919482286156,"diagnostic identifiable-block Wald approximation",-1.4686074231798
+"organic","packaged_snacks","B","A-B versus C-E",-1.36720882194742,0.115454907730549,0.254817208075247,0.203213030044428,0.319525817399938,"diagnostic identifiable-block Wald approximation",-1.36720882194742
+"organic","packaged_snacks","C","A-C versus D-E",-0.855986696341748,0.066929461556119,0.424863772666762,0.372630323355853,0.484419044856562,"diagnostic identifiable-block Wald approximation",-0.855986696341748
+"organic","packaged_snacks","D","A-D versus E",-0.24322669260536,0.0829150353921593,0.784093745368942,0.666483322638679,0.922458193091201,"diagnostic identifiable-block Wald approximation",-0.24322669260536
+"no_added_sugar","breakfast_cereals","A","A versus B-E",-1.17647640140276,0.102980631980124,0.308363375323431,0.252001953357073,0.377330294365316,"diagnostic identifiable-block Wald approximation",-1.17647640140276
+"no_added_sugar","breakfast_cereals","B","A-B versus C-E",-1.41737249688395,0.106120689618453,0.242349956330182,0.196839018646437,0.298383428941688,"diagnostic identifiable-block Wald approximation",-1.41737249688395
+"no_added_sugar","breakfast_cereals","C","A-C versus D-E",-1.62144737542963,0.170178174205914,0.197612472557594,0.141564958456816,0.275849968353844,"diagnostic identifiable-block Wald approximation",-1.62144737542963
+"no_added_sugar","breakfast_cereals","D","A-D versus E",-2.19184008756466,0.712400750511288,0.111711001354465,0.0276495573947024,0.451339876637891,"diagnostic identifiable-block Wald approximation",-2.19184008756466
+"no_added_sugar","yogurts","A","A versus B-E",-2.17943076238131,0.173752014844411,0.113105896450146,0.0804608368675356,0.158995907945284,"diagnostic identifiable-block Wald approximation",-2.17943076238131
+"no_added_sugar","yogurts","B","A-B versus C-E",-2.08698495034443,0.208779766609273,0.124060621429602,0.0823980676741096,0.186788819494792,"diagnostic identifiable-block Wald approximation",-2.08698495034443
+"no_added_sugar","yogurts","C","A-C versus D-E",,,,,,"not finitely estimable: separation / no E yogurts",-35
+"no_added_sugar","yogurts","D","A-D versus E",,,,,,"not finitely estimable: separation / no E yogurts",0
+"no_added_sugar","bars","A","A versus B-E",-1.90380289618964,0.357096729962802,0.14900090545296,0.0739983497341328,0.300023850607051,"diagnostic identifiable-block Wald approximation",-1.90380289618964
+"no_added_sugar","bars","B","A-B versus C-E",-1.45030368960549,0.313168165084484,0.234499062351353,0.12693079108239,0.433226719653627,"diagnostic identifiable-block Wald approximation",-1.45030368960549
+"no_added_sugar","bars","C","A-C versus D-E",-1.4816411899726,0.22877716649093,0.227264398096178,0.145141748778784,0.355852861610054,"diagnostic identifiable-block Wald approximation",-1.4816411899726
+"no_added_sugar","bars","D","A-D versus E",-1.41141020603759,0.466531630960442,0.243799233468985,0.0977040563159464,0.60834798964599,"diagnostic identifiable-block Wald approximation",-1.41141020603759
+"no_added_sugar","packaged_snacks","A","A versus B-E",-1.15267734126624,0.277778128222792,0.315790158528788,0.18320995795259,0.544312248843172,"diagnostic identifiable-block Wald approximation",-1.15267734126624
+"no_added_sugar","packaged_snacks","B","A-B versus C-E",-1.72352858381505,0.213083764225657,0.178435411457808,0.117516942806228,0.27093281446758,"diagnostic identifiable-block Wald approximation",-1.72352858381505
+"no_added_sugar","packaged_snacks","C","A-C versus D-E",-1.94008124094538,0.237039599085854,0.143692275607186,0.0902944885637225,0.22866811028671,"diagnostic identifiable-block Wald approximation",-1.94008124094538
+"no_added_sugar","packaged_snacks","D","A-D versus E",-2.04072614409888,0.586448864688821,0.129934325570151,0.0411650403146653,0.410127837415368,"diagnostic identifiable-block Wald approximation",-2.04072614409888
