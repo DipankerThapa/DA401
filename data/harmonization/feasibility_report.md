@@ -139,7 +139,7 @@ All 25 cells are included in `conditional_confusion_tables.csv`, separately over
 
 Using the original 2017/2021 algorithm is not an automatic solution: its favorable component includes nuts and selected oils, unlike the available 2023-named FVL measure, and it still needs coherent category and nutrition inputs. Changing versions would not resolve missing provenance or quantities. No alternative has been selected.
 
-## Existing human image-validation sampling design
+## Existing image-validation sampling design
 
 The existing sample is a **five-market, five-claim pilot**, not a newly drawn France-only sample of the 17,275 products. Its eligible frame is 61,365 unique numeric-code, assigned-category products with an eligible front-image URL, regardless of grade or label completeness. Seed: **20260927**. A multi-market product is assigned once to a candidate market using a deterministic SHA-256 choice. This artificial `validation_market` is not an exclusive sales market.
 
@@ -174,7 +174,7 @@ The two main cues each have 100 tagged and 100 untagged tasks across the five ma
 
 A deterministic independently selected **176-task subset** (ceil(20% of 878)) is allocated to the blinded second reviewer. The separate technical-image pilot has 100 products, five per assigned market × category cell; accessibility/decodability is not cue validation.
 
-The human-facing sheet supplies `sample_id`, `claim`, `code`, `product_name`, `product_url`, `image_url`. Human reviewers must complete:
+The sheet supplies `sample_id`, `claim`, `code`, `product_name`, `product_url`, `image_url`:
 
 - `reviewer`, `review_date`;
 - `outcome`: `confirmed_claim`, `no_visible_claim`, `unreadable_image`, `insufficient_package_coverage`, or `inaccessible_image`;
