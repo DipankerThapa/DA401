@@ -1,0 +1,4 @@
+figure,reference_shape,generated_shape,pixel_identical
+1,"(1242, 1909, 4)","(1242, 1909, 4)",True
+2,"(1357, 1909, 4)","(1357, 1909, 4)",True
+3,"(874, 1909, 4)","(874, 1909, 4)",True

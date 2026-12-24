@@ -1,0 +1,4 @@
+field,max_absolute_difference,tolerance,passed
+OR,0.0,1e-06,True
+CI_low,0.0,1e-06,True
+CI_high,0.0,1e-06,True

@@ -1,0 +1,40 @@
+check,expected,reproduced,passed
+unique cohort,17275.0,17275.0,True
+breakfast_cereals,4740.0,4740.0,True
+yogurts,5363.0,5363.0,True
+bars,1140.0,1140.0,True
+packaged_snacks,6032.0,6032.0,True
+sugar Wald,90.76248464984523,90.76248464984478,True
+sodium Wald,42.655930661418424,42.65593066142039,True
+saturated_fat Wald,19.8333058462583,19.83330584625842,True
+fiber Wald,28.80853925617968,28.80853925618011,True
+protein Wald,48.44852845814857,48.4485284581485,True
+no_added_sugar_cue1 N,87.0,87.0,True
+no_added_sugar_cue1 DE,37.0,37.0,True
+no_added_sugar_cue0 N,1053.0,1053.0,True
+no_added_sugar_cue0 DE,806.0,806.0,True
+organic_cue1 N,303.0,303.0,True
+organic_cue1 DE,219.0,219.0,True
+organic_cue0 N,837.0,837.0,True
+organic_cue0 DE,624.0,624.0,True
+either tag N,6169.0,6169.0,True
+either tag DE,1611.0,1611.0,True
+conditional N,11379.0,11379.0,True
+conditional agreement,11297.0,11297.0,True
+HC3 excludes zero,74.0,74.0,True
+cluster includes zero after HC3 exclusion,16.0,16.0,True
+yogurt N,5363.0,5363.0,True
+yogurt DE,52.0,52.0,True
+yogurt NAS N,146.0,146.0,True
+yogurt NAS DE,0.0,0.0,True
+Firth OR,0.3163,0.3163106642064857,True
+Firth lower,0.0025,0.0025006305985467,True
+Firth upper,2.22,2.2192873572689154,True
+breakfast_cereals conditional sugar 0,-8.92,-8.921485766095914,True
+breakfast_cereals conditional sugar 1,-2.43,-2.43437163544861,True
+yogurts conditional sugar 0,-5.57,-5.571776394876125,True
+yogurts conditional sugar 1,-5.0,-5.004853051790599,True
+bars conditional sugar 0,-11.15,-11.152388290856727,True
+bars conditional sugar 1,1.76,1.7599335287378253,True
+packaged_snacks conditional sugar 0,-1.94,-1.9377563727952627,True
+packaged_snacks conditional sugar 1,0.85,0.8536699370754233,True
