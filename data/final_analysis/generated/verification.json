@@ -1,0 +1,49 @@
+{
+  "reference_comparisons": [
+    {
+      "file": "binary_cutoffs.csv",
+      "rows": 32,
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-07
+    },
+    {
+      "file": "flag_sensitivity.csv",
+      "rows": 96,
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-07
+    },
+    {
+      "file": "grade_counts.csv",
+      "rows": 75,
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-07
+    },
+    {
+      "file": "interaction_tests.csv",
+      "rows": 5,
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-07
+    },
+    {
+      "file": "nutrients.csv",
+      "rows": 240,
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-07
+    },
+    {
+      "file": "yogurt_firth.csv",
+      "rows": 1,
+      "passed": true,
+      "rtol": 1e-05,
+      "atol": 1e-07
+    }
+  ],
+  "all_targets_pass": true,
+  "references_unchanged": true,
+  "nine_outputs_present": true
+}
